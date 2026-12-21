@@ -100,11 +100,12 @@ Places where I corrected it: the reconciliation (its first checker measured agai
 baseline), and classifying orphans by log evidence rather than by matching carts (which
 changed 7 "failed purchases" into 13). The conversation is in `AI-LOG/`.
 
-**Recovery before submitting.** I lost my working copy of the project before submitting. I rebuilt
-the files from the transcript in `AI-LOG/ai.log` with a second Claude Code session. Files the transcript shows in full were copied from it unchanged. Edits it shows
-only in part were rewritten to the behaviour it describes. The rebuilt code gives the same results
-as the transcript: 79 tests pass, and the repair rehearsal makes 399 actions, refunds 1,327.26,
-leaves 0 unresolved and passes every checker check.
+**Restore before submitting.** Before submitting, my original working files were no longer
+available on my machine. I restored them from the transcript in `AI-LOG/ai.log` with a second
+Claude Code session. Files the transcript shows in full were copied from it unchanged. Edits it
+shows only in part were rewritten to the behaviour it describes. The restored code gives the same
+results as the transcript: 79 tests pass, and the repair rehearsal makes 399 actions, refunds
+1,327.26, leaves 0 unresolved and passes every checker check.
 
 ## Not done
 
